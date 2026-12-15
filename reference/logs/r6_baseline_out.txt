@@ -1,0 +1,10 @@
+AS types used: <StringArray>
+['NSPIN']
+Length: 1, dtype: str | distinct prices in [14.9,15.1]: [np.float64(14.91), np.float64(14.92), np.float64(14.93), np.float64(14.94), np.float64(14.95), np.float64(14.96), np.float64(14.97), np.float64(14.98), np.float64(14.99), np.float64(15.0)]
+         window  intervals  floor_freq  floor_mass  above_mass  floor_share
+Feb 1 - May end      11516      0.0188      0.2813      1.2366       0.1854
+Feb 1 - Jun end      14396      0.0217      0.3251      1.1603       0.2189
+Feb 1 - Jul end      17372      0.0181      0.2711      1.1167       0.1954
+Feb 1 - Aug end      20348      0.0157      0.2359      1.4212       0.1424
+Feb 1 - Sep end      23228      0.0138      0.2066      1.4695       0.1233
+Feb 1 - Oct end      26204      0.0126      0.1889      1.6132       0.1048

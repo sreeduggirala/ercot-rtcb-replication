@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the paper and include the full Git commit used to reproduce its results."
+title: "The ERCOT Non-Spin Day-Ahead Premium under Real-Time Co-Optimization: Replication Code"
+type: software
+authors:
+  - family-names: Duggirala
+    given-names: Sreevanth
+version: 0.1.0
+abstract: "Analysis code for the day-ahead premium in ERCOT Non-Spinning Reserve after the RTC+B market change."
+license: MIT

@@ -1,0 +1,7 @@
+MW of cheap offers above physical swing (post-strat mean): {'da1': 98, 'da15': 278, 'rt1': 573, 'rt15': 702}
+capped, p=$1: net gap +11498, positive 12776 MW; HHI 527; top-3 0.318 {'QLUMN': 0.152, 'QHEI1': 0.106, 'QSHEL2': 0.06}; battery share 0.676
+capped, p=$15: net gap +12143, positive 14177 MW; HHI 474; top-3 0.313 {'QLUMN': 0.12, 'QCALP': 0.099, 'QHEI1': 0.095}; battery share 0.588
+deliverable offers / Q_DA quantiles: [1.01, 1.1, 1.17, 1.27, 1.43]
+QSE pivotal frequency (deliverable): {'QLUMN': 0.35, 'QLCRA': 0.192, 'QTENSK': 0.153, 'QTEN23': 0.148, 'QEDF21': 0.147}
+deliverable 1{pivotal}: +0.49 95% CI [-0.70, +1.68]; mean spread 0.82
+on-curve (both markets) share of hours 0.739; primary RSI min 1.05

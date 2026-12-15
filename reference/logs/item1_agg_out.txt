@@ -1,0 +1,10 @@
+days 162 (A 90), hours 3888
+Post-stratified mean MW of Q_RT - Q_DA by supplier class [95% day-cluster CI]:
+  esr      +414  [+351, +471]
+  gen     +1086  [+1028, +1145]
+  load      +46  [+38, +55]
+  aso      -986  [-1013, -959]
+  sa         +0  [+0, +0]
+  gap      +559  [+526, +592]
+QSE positive-gap concentration: HHI 1023, top-3 share 0.474, top-10 0.664, QSEs 132
+  top-3 shares: {'QLUMN': 0.243, 'QAEN': 0.179, 'QEDF21': 0.051}

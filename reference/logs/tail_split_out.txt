@@ -1,0 +1,43 @@
+(1) payout concentration (hourly, post-Feb)
+       payout  pay_hours  pay_days  top5h  top20h  top3d  payout p5  payout p95  spread/payout  ratio p5  ratio p95
+REGUP   0.223       46.0      20.0  0.315   0.704  0.418      0.124       0.341          0.106    -0.398      1.009
+REGDN   0.012        6.0       6.0  0.845   1.000  0.532      0.004       0.021         14.462     6.999     38.092
+RRS     0.180       32.0      16.0  0.369   0.826  0.494      0.093       0.287          2.163     0.999      4.959
+ECRS    0.393       60.0      28.0  0.327   0.672  0.402      0.226       0.598          0.868     0.240      2.125
+NSPIN   1.587      298.0     108.0  0.163   0.359  0.226      1.169       2.059          0.553     0.231      1.025
+
+(2) Non-Spin 15-min intervals 29568; floor share 0.0112, above-floor share 0.0328; req joined 1.000, load 1.000, energy px 1.000
+payout mass $/MW-h: floor 0.167  above-floor 1.534
+by month (share of intervals):
+m             2          3          4          5          6          7          8          9          10         11         12
+floor     0.0048     0.0000     0.0073     0.0612     0.0333     0.0007     0.0020     0.0000     0.0034     0.0000     0.0000
+above     0.0000     0.0266     0.0476     0.0094     0.0312     0.0165     0.0477     0.0503     0.0638     0.0381     0.0000
+req    3683.1667  2692.0633  3013.5833  4116.5417  3583.2917  2741.2500  2833.9167  2333.2500  3068.8333  3076.7698  3217.5833
+floor / above-floor share by requirement quintile (mean req MW):
+             req   floor   above
+req_q                           
+0      1941.0281  0.0002  0.0667
+1      2542.1118  0.0000  0.0390
+2      3018.1331  0.0003  0.0249
+3      3549.8015  0.0027  0.0151
+4      4549.3678  0.0540  0.0179
+floor / above-floor share by RT energy-price quintile (mean $/MWh):
+           E   floor   above
+E_q                         
+0    10.5515  0.0000  0.0000
+1    20.0191  0.0000  0.0000
+2    25.7692  0.0003  0.0003
+3    33.2515  0.0135  0.0058
+4    62.7262  0.0419  0.1579
+
+LPM, day-clustered t (coefficients per GW / per log-$):
+  floor          req (GW) +0.0293 (t +7.5)  load (GW) +0.0001 (t +0.9)  ln RT energy px +0.0180 (t +6.9)
+  above-floor    req (GW) -0.0089 (t -3.3)  load (GW) -0.0008 (t -2.7)  ln RT energy px +0.0712 (t +7.4)
+  floor $        req (GW) +0.4391 (t +7.5)  load (GW) +0.0011 (t +0.9)  ln RT energy px +0.2704 (t +6.9)
+  above-floor $  req (GW) -0.4406 (t -2.3)  load (GW) -0.0494 (t -1.8)  ln RT energy px +5.0348 (t +4.0)
+
+LPM with month + hour FE, day-clustered t:
+  floor          req (GW) +0.0345 (t +7.3)  load (GW) +0.0006 (t +2.0)  ln RT energy px +0.0112 (t +4.8)
+  above-floor    req (GW) -0.0116 (t -3.0)  load (GW) -0.0017 (t -2.4)  ln RT energy px +0.0684 (t +6.6)
+  floor $        req (GW) +0.5168 (t +7.3)  load (GW) +0.0095 (t +2.0)  ln RT energy px +0.1678 (t +4.8)
+  above-floor $  req (GW) -0.9572 (t -2.5)  load (GW) -0.1409 (t -2.2)  ln RT energy px +5.7730 (t +3.6)

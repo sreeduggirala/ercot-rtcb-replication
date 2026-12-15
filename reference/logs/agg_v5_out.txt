@@ -1,0 +1,38 @@
+
+=== Revision 5 (primary): 162 days (A 90) ===
+gap Q_RT - Q_DA +560 MW [+526, +592]; curve gap $1.032/MW-h [0.475, 1.585]
+line             MW               95% CI  $ (prop.)
+shift        +12180 [  +11743,   +12869]    +22.465
+move          -3740 [   -3966,    -3521]     -6.897
+ccx            +367 [    +339,     +396]     +0.677
+absorb        -1696 [   -1782,    -1633]     -3.128
+commit         -449 [    -572,     -367]     -0.828
+displ         -4961 [   -5241,    -4733]     -9.150
+cap           -1757 [   -1991,    -1617]     -3.241
+proxy          +626 [    +554,     +702]     +1.154
+pb              +24 [     +16,      +30]     +0.044
+rem             -34 [     -44,      -28]     -0.064
+shift_net    +10146 [   +9728,   +10778]    +18.714 (memo)
+move_net      -3402 [   -3608,    -3204]     -6.274 (memo)
+identity check on means: +2.83e-05 MW
+Rule 1: unexplained (|pb|+|rem|)/|gap| = 0.104, bootstrap upper 95% 0.119 -> passes (<= 1/3)
+
+=== Sensitivity: no DA capability proxy (rev 4 item 5): 162 days (A 90) ===
+gap Q_RT - Q_DA +560 MW [+526, +592]; curve gap $1.032/MW-h [0.475, 1.585]
+line             MW               95% CI  $ (prop.)
+shift        +12180 [  +11743,   +12869]    +22.465
+move          -3740 [   -3966,    -3521]     -6.897
+ccx            +367 [    +339,     +396]     +0.677
+absorb        -1696 [   -1782,    -1633]     -3.128
+commit         -449 [    -572,     -367]     -0.828
+displ         -4961 [   -5241,    -4733]     -9.150
+cap           -2029 [   -2272,    -1881]     -3.743
+proxy          +626 [    +554,     +702]     +1.154
+pb              +58 [     +50,      +65]     +0.107
+rem            +203 [    +178,     +230]     +0.375
+shift_net    +10146 [   +9728,   +10778]    +18.714 (memo)
+move_net      -3402 [   -3608,    -3204]     -6.274 (memo)
+identity check on means: +2.83e-05 MW
+Rule 1: unexplained (|pb|+|rem|)/|gap| = 0.466, bootstrap upper 95% 0.515 -> INCONCLUSIVE (> 1/3)
+
+Shift in each line, sensitivity minus primary (MW): {'shift': 0.0, 'move': 0.0, 'ccx': 0.0, 'absorb': 0.0, 'commit': 0.0, 'displ': 0.0, 'cap': -272.0, 'proxy': 0.0, 'pb': 34.0, 'rem': 238.0}

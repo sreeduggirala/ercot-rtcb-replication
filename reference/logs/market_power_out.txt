@@ -1,0 +1,29 @@
+days 162, hours 3888 (dropped 0)
+
+1. CONCENTRATION, DA Non-Spin offers <= $15: HHI mean 636, quantiles [423.0, 506.0, 594.0, 741.0, 1046.0]; top-3 share mean 0.356, quantiles [0.259, 0.311, 0.349, 0.401, 0.491]
+
+2. PIVOTALITY
+ PRIMARY (CC siblings excluded): RSI quantiles [1.51, 1.78, 2.0, 2.43, 2.82]; pivotal hours 0.000 (n 0); pivotal share of on-curve spread dollars 0.000
+   1{pivotal}: NOT IDENTIFIED (no within-cell variation)
+   RSI: coef -2.341 (se 1.421, t -1.65); energy-spread coef +0.455 (t +5.12)
+ sensitivity: raw offers: RSI quantiles [1.59, 1.91, 2.13, 2.61, 3.06]; pivotal hours 0.000 (n 0); pivotal share of on-curve spread dollars 0.000
+   1{pivotal}: NOT IDENTIFIED (no within-cell variation)
+   RSI: coef -2.499 (se 1.339, t -1.87); energy-spread coef +0.455 (t +5.12)
+   (would not meet the rule)
+ sensitivity: deliverable offers: RSI quantiles [0.81, 0.95, 1.03, 1.13, 1.29]; pivotal hours 0.368 (n 1534); pivotal share of on-curve spread dollars 0.586
+   1{pivotal}: coef +0.490 (se 0.609, t +0.81); energy-spread coef +0.455 (t +5.11)
+   RSI: coef -3.941 (se 6.291, t -0.63); energy-spread coef +0.455 (t +5.10)
+   (would not meet the rule)
+ READING RULE: ROBUSTNESS SECTION ONLY
+
+3. OFFER-BASED QSE CUT
+ p = $1 (PRIMARY): net offer gap +11974 MW, positive gap 13298 MW; HHI 506; top-3 0.308; top-10 0.569; QSEs 140; battery share 0.687; unmapped 0.0004
+    QLUMN: share 0.147, portfolio 18,412 MW HSL, DA-pivotal 0.000 of hours, battery share 0.032
+    QHEI1: share 0.102, portfolio 725 MW HSL, DA-pivotal 0.000 of hours, battery share 1.000
+    QSHEL2: share 0.060, portfolio 400 MW HSL, DA-pivotal 0.000 of hours, battery share 1.000
+    reading: MIXED
+ p = $15: net offer gap +12567 MW, positive gap 14742 MW; HHI 455; top-3 0.302; top-10 0.554; QSEs 144; battery share 0.600; unmapped 0.0003
+    QLUMN: share 0.115, portfolio 18,412 MW HSL, DA-pivotal 0.000 of hours, battery share 0.037
+    QCALP: share 0.095, portfolio 9,098 MW HSL, DA-pivotal 0.000 of hours, battery share 0.000
+    QHEI1: share 0.091, portfolio 725 MW HSL, DA-pivotal 0.000 of hours, battery share 1.000
+    reading: MIXED

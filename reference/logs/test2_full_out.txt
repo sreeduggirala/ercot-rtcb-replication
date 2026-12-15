@@ -1,0 +1,10 @@
+days used 162 (A 90, non-A 72), hours 3888; failed/missing: none
+on-curve share, post-stratified: 0.881 | excluding pilot days: 0.879 | unweighted: 0.870
+RULE (both >= 0.80): HOLDS
+median |curve(Q_RT) - RT| = 0.059
+by stratum: {False: 0.903, True: 0.844}
+by month: {2: 0.869, 3: 0.914, 4: 0.888, 5: 0.676, 6: 0.812, 7: 0.94, 8: 0.919, 9: 0.973, 10: 0.899}
+miss rate by RT price tercile: {Interval(0.009000000000000001, 0.0825, closed='right'): 0.005, Interval(0.0825, 0.908, closed='right'): 0.076, Interval(0.908, 568.818, closed='right'): 0.309}
+Q_RT - Q_DA: post-strat mean +559 MW, median +596, share > 0 0.933
+curve-implied spread mean 1.03 vs actual DA-RT 0.82; hourly corr 0.983 (n 3888)
+corr excluding pilot days 0.983; corr by stratum {False: np.float64(0.946), True: np.float64(0.987)}

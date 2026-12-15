@@ -1,0 +1,8 @@
+check: AS-only file MCPC vs panel DA MCPC, max |diff| 0.000 over 3888 hours
+days 162 (A 90), hours 3888
+1. mean AS-only Non-Spin award 986 MW [959.089, 1012.595]; award-weighted margin DA-RT $0.582/MW-h [0.165, 0.967]; total margin $13,769/day [3966.339, 22872.714]; (Non-Spin spread 0.824)
+2. QSEs with any award 27; HHI 909; top-3 share 0.422 ({'QTOTL8': 0.161, 'QFRACP': 0.152, 'QTOTL5': 0.109}); award MW share from QSEs with positive cumulative margin 0.995
+3. hourly AS-only offered MW priced <= p_DA 988 vs awarded 986; offered in (p, p+1] 186, (p, p+5] 255
+4. trend: AS-only award MW +14.9 MW per 30 days (t 1.41); Non-Spin spread -0.001 $/MW-h per 30 days (t -0.00)
+   monthly (unweighted day means):  {'aw': {2: 940.27, 3: 1040.35, 4: 899.04, 5: 810.28, 6: 934.54, 7: 1084.05, 8: 1124.94, 9: 988.73, 10: 865.39}, 'spread': {2: 0.84, 3: -2.27, 4: 2.12, 5: 1.17, 6: -0.03, 7: 0.18, 8: -2.06, 9: 1.69, 10: 0.02}}
+READING: virtual sellers earn the premium: YES; classification: LIMITS TO ARBITRAGE

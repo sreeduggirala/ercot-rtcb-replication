@@ -1,0 +1,5 @@
+REGUP  spread 0.024  HAC t 0.2  HAC 95% [-0.244, 0.291]  block-bootstrap 90% [-0.21, 0.24], 95% [-0.25, 0.29]  days 308
+REGDN  spread 0.179  HAC t 2.7  HAC 95% [0.048, 0.309]  block-bootstrap 90% [0.06, 0.27], 95% [0.04, 0.29]  days 308
+RRS    spread 0.390  HAC t 3.1  HAC 95% [0.146, 0.634]  block-bootstrap 90% [0.19, 0.60], 95% [0.16, 0.65]  days 308
+ECRS   spread 0.341  HAC t 2.1  HAC 95% [0.023, 0.659]  block-bootstrap 90% [0.05, 0.59], 95% [-0.00, 0.65]  days 308
+NSPIN  spread 0.877  HAC t 2.8  HAC 95% [0.264, 1.491]  block-bootstrap 90% [0.33, 1.38], 95% [0.23, 1.47]  days 308
